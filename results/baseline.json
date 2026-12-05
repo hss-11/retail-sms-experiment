@@ -1,0 +1,25 @@
+{
+  "customers": 200039,
+  "groups": [
+    {
+      "treatment_flg": 0,
+      "customers": 100058,
+      "buyers": 60363,
+      "purchase_rate": 0.6032800975434248
+    },
+    {
+      "treatment_flg": 1,
+      "customers": 99981,
+      "buyers": 63639,
+      "purchase_rate": 0.6365109370780448
+    }
+  ],
+  "difference_percentage_points": 3.3230839534620027,
+  "wald_95_percentage_points": [
+    2.8978913610298753,
+    3.7482765458941296
+  ],
+  "relative_lift_percent": 5.508359992304906,
+  "srm_p_if_equal_allocation": 0.8633113903439604,
+  "input_sha256": "0a218e864a1ec1dfe26e980a082b81d5f46d199c4a6ae32abbaa95265af1c2c7"
+}
