@@ -1,50 +1,49 @@
-# X5 SMS marketing experiment
+# X5 SMS experiment and targeting budget
 
 [中文](README.md)
 
-I used the public X5 RetailHero sample to estimate the purchase-rate difference between the SMS treatment and control groups. I checked customer identifiers, group assignments, and purchase labels before calculating the rates.
+With the same **50%** contact budget, model-based ranking yielded an offline estimate of **10.50 additional buyers per 1,000 eligible customers** versus historical purchase frequency. The paired 95% bootstrap interval was **[4.15, 16.58]**.
+
+The purchase history spans **2018-11-21 to 2019-03-18**. I used the historical sample to demonstrate how to compare targeting rules. The estimates apply to that sample.
 
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB)](baseline.py)
 [![X5 RetailHero](https://img.shields.io/badge/Data-X5%20RetailHero-29578A)](https://ods.ai/competitions/x5-retailhero-uplift-modeling/data)
 [![A/B](https://img.shields.io/badge/Results-A%2FB-217A59)](results/baseline.json)
 
-## Results
+![Final-holdout budget curves showing 10.50 additional buyers per 1,000 eligible customers over purchase frequency at 50% coverage](docs/images/retailhero-budget.png)
+
+## Targeting under a fixed budget
+
+On the validation set, I compared candidate models and budgets using estimated uplift minus 1.96 standard errors. I selected the T-learner with the original 31 features and a 50% contact budget, then evaluated the locked rule once on the final holdout of 40,008 eligible customers. The frequency rule ranks customers by descending receipt count before the historical cutoff. Both rules use the top 20,004 slots.
+
+| Comparison | Additional buyers per 1,000 eligible | Per 1,000 planned contacts | 95% bootstrap interval per 1,000 eligible |
+|---|---:|---:|---|
+| Historical purchase frequency at the same budget | +10.50 | +20.99 | Paired [4.15, 16.58] |
+| No contact | +21.96 | +43.93 | [15.43, 28.35] |
+
+The eligible-customer denominator includes the uncontacted half of the holdout. Each curve is relative to no contact. At the point estimate, the locked rule has positive incremental contribution versus no contact when contact cost is below about **4.4%** of the contribution from an additional purchase. The break-even ratio is **0.0439**.
+
+[Results](docs/05_执行结果与验收报告.md) · [Data audit](docs/03_数据审查与环境.md) · [References](docs/02_参考方法与迁移说明.md) · [Workflow](docs/07_详细工作流程与注意事项.md) · [Review](docs/08_成果审核与修复记录.md) · [Frozen results](results/2026-12-02/final_result.json) · [Verification summary](results/2026-12-02/independent_acceptance.json)
+
+Published documents retain their original numbers. The planning drafts (01 and 04) and work log (06) are kept in the local project.
+
+## Overall purchase rate
 
 | Group | Customers | Customers who purchased | Purchase rate |
 |---|---:|---:|---:|
 | Control | 100,058 | 60,363 | 60.328% |
 | Treatment | 99,981 | 63,639 | 63.651% |
 
-The treatment group was **3.323 percentage points** higher. The approximate customer-level 95% interval was **[2.898, 3.748] percentage points**. The relative difference from the control rate was about **+5.51%**. Each customer contributes one binary purchase outcome to their group. I used a normal approximation for the difference between two independent proportions.
+The treatment group was **3.323 percentage points** higher, with a **[2.898, 3.748] percentage-point** Wald 95% interval for two independent proportions. The relative difference from control was about **+5.51%**. I used the public treatment flag, counted one outcome per customer, and made no adjustment for compliance. This can be read as an intention-to-treat (ITT) comparison if the flag represents original randomized assignment. Full assignment logs are unavailable.
 
 ## Quick start
 
-Use Python 3.11 or newer. Run the script from the repository root. It uses the standard library and verifies the SHA256 of the compressed file from the scikit-uplift mirror.
+Use Python 3.11 or newer and run `python baseline.py --download`. The standard-library script downloads and verifies the file from the scikit-uplift mirror by SHA256. If you have the same file, run `python baseline.py --input PATH_TO_FILE` and compare the output with the [baseline results](results/baseline.json). [Mirror documentation](https://www.uplift-modeling.com/en/latest/api/datasets/fetch_x5.html)
 
-```sh
-python baseline.py --download
-```
-
-If you already have the same compressed file, use `python baseline.py --input PATH_TO_FILE`. Compare the output with the [baseline results](results/baseline.json). See the [mirror documentation](https://www.uplift-modeling.com/en/latest/api/datasets/fetch_x5.html) for the source.
-
-## Main analysis under a fixed contact budget
-
-I locked a T-learner with the original 31 features and a 50% contact budget on the validation set. The final holdout had 40,008 eligible customers. Each rule used 20,004 contact slots.
-
-| Same-budget comparison | Offline estimate | Interval |
-|---|---|---|
-| T-learner versus historical purchase frequency | 10.50 additional buyers per 1,000 eligible customers | Paired 95% bootstrap interval [4.15, 16.58] |
-
-Project notes in Chinese are available for the [results](docs/05_执行结果与验收报告.md), [data audit](docs/03_数据审查与环境.md), [references](docs/02_参考方法与迁移说明.md), [workflow](docs/07_详细工作流程与注意事项.md), and [review](docs/08_成果审核与修复记录.md).
-
-See the [frozen results](results/2026-12-02/final_result.json) and [verification summary](results/2026-12-02/independent_acceptance.json). The quick start reproduces the overall A/B comparison. The strategy estimate applies to the recent active customers in this historical sample. Contact costs and incremental margins require separate validation.
-
-The main analysis code (`prepare.py`, `analyze.py`, and `features.sql`) and detailed audit files (`audit/`) remain in the local project.
+The script reproduces the overall A/B comparison. The main analysis code (`prepare.py`, `analyze.py`, and `features.sql`) and detailed audit files (`audit/`) are in the local project.
 
 ## Limits
 
-I checked whether the observed group sizes departed from an assumed 1:1 allocation. The sample ratio test gave p≈0.863, so the counts provide no evidence of a departure from that split. Causal interpretation still depends on how customers were assigned.
-
-The public sample lacks full assignment logs, delivery records, and the exact customer-level outcome window. A decision to expand targeting would also need contact cost, incremental margin, and opt-out data.
+Under an assumed 1:1 allocation, the sample ratio test gave p≈0.863. The group counts provide no evidence of a departure from that split. The exact outcome window, delivery records, costs, and margins are unavailable. Wider targeting needs validation beyond the historically active customers in this sample.
 
 My original code and documentation are licensed under MIT. The X5 RetailHero dataset is subject to the publisher's terms. [Repository license](LICENSE) · [Dataset source](https://ods.ai/competitions/x5-retailhero-uplift-modeling/data)
