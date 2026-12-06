@@ -27,6 +27,18 @@ python baseline.py --download
 
 If you already have the same compressed file, use `python baseline.py --input PATH_TO_FILE`. Compare the output with the [baseline results](results/baseline.json). See the [mirror documentation](https://www.uplift-modeling.com/en/latest/api/datasets/fetch_x5.html) for the source.
 
+## Main analysis under a fixed contact budget
+
+I locked a T-learner with the original 31 features and a 50% contact budget on the validation set. The final holdout had 40,008 eligible customers. Each rule used 20,004 contact slots.
+
+| Same-budget comparison | Offline estimate | Interval |
+|---|---|---|
+| T-learner versus historical purchase frequency | 10.50 additional buyers per 1,000 eligible customers | Paired 95% bootstrap interval [4.15, 16.58] |
+
+Project notes in Chinese are available for the [results](docs/05_执行结果与验收报告.md), [data audit](docs/03_数据审查与环境.md), [references](docs/02_参考方法与迁移说明.md), [workflow](docs/07_详细工作流程与注意事项.md), and [review](docs/08_成果审核与修复记录.md).
+
+See the [frozen results](results/2026-12-02/final_result.json) and [verification summary](results/2026-12-02/independent_acceptance.json). The quick start reproduces the overall A/B comparison. The strategy estimate applies to the recent active customers in this historical sample. Contact costs and incremental margins require separate validation.
+
 ## Limits
 
 I used a normal approximation for the difference between two independent proportions. Under a planned 1:1 split, the sample ratio check gave p≈0.863. Causal interpretation still depends on how customers were assigned.

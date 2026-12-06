@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "checks": [
+    "primary counts and uncertainty",
+    "AIPW independently reconstructed",
+    "paired policy difference",
+    "bootstrap quantiles",
+    "split isolation",
+    "locked model digest",
+    "exact budget coverage",
+    "all 24 heldout policy values"
+  ],
+  "no_refit": true
+}

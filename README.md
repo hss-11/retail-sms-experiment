@@ -27,6 +27,18 @@ python baseline.py --download
 
 已有同一版本的压缩包时，运行 `python baseline.py --input PATH_TO_FILE`。终端输出可与[基准结果](results/baseline.json)核对。[镜像说明](https://www.uplift-modeling.com/en/latest/api/datasets/fetch_x5.html)记录了数据来源。
 
+## 主分析｜同预算触达策略
+
+我在验证集锁定使用原 31 项特征的 T-learner，预算为触达 50% 的适用客户。最终留出集有 40,008 名客户，两条规则各使用 20,004 个触达名额。
+
+| 同预算比较 | 离线估计 | 区间 |
+|---|---|---|
+| T-learner 相对历史购买频次规则 | 每千名适用客户多 10.50 名购买客户 | 配对 Bootstrap 95% 区间 [4.15, 16.58] |
+
+[执行结果](docs/05_执行结果与验收报告.md) · [数据审查](docs/03_数据审查与环境.md) · [方法参考](docs/02_参考方法与迁移说明.md) · [工作流程](docs/07_详细工作流程与注意事项.md) · [审核与修复](docs/08_成果审核与修复记录.md)
+
+此节提供离线评价的[冻结结果](results/2026-12-02/final_result.json)和[验收摘要](results/2026-12-02/independent_acceptance.json)。上面的快速开始复算总体 A/B 结果。策略估计来自近期活跃的历史客户，实际触达成本和毛利需要另行验证。
+
 ## 已知限制
 
 我用两独立样本均值差的正态近似计算区间。假设预定分流为 1:1，样本比例检验得到 p≈0.863。检验针对样本比例，因果解释还依赖实际分配机制。
