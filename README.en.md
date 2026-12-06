@@ -39,6 +39,8 @@ Project notes in Chinese are available for the [results](docs/05_执行结果与
 
 See the [frozen results](results/2026-12-02/final_result.json) and [verification summary](results/2026-12-02/independent_acceptance.json). The quick start reproduces the overall A/B comparison. The strategy estimate applies to the recent active customers in this historical sample. Contact costs and incremental margins require separate validation.
 
+The main analysis code (`prepare.py`, `analyze.py`, and `features.sql`) and detailed audit files (`audit/`) remain in the local project.
+
 ## Limits
 
 I checked whether the observed group sizes departed from an assumed 1:1 allocation. The sample ratio test gave p≈0.863, so the counts provide no evidence of a departure from that split. Causal interpretation still depends on how customers were assigned.

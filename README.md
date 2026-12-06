@@ -39,6 +39,8 @@ python baseline.py --download
 
 此节提供离线评价的[冻结结果](results/2026-12-02/final_result.json)和[验收摘要](results/2026-12-02/independent_acceptance.json)。上面的快速开始复算总体 A/B 结果。策略估计来自近期活跃的历史客户，实际触达成本和毛利需要另行验证。
 
+主分析的特征加工和训练代码（`prepare.py`、`analyze.py`、`features.sql`）以及 `audit/` 审计明细仅保存在本地完整版。
+
 ## 已知限制
 
 我以 1:1 为目标分流比例，检验观测到的两组客户人数是否偏离该比例。p≈0.863，样本人数没有提供偏离预期的证据。因果解释仍依赖实际分配机制。
