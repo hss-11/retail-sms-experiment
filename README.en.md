@@ -14,18 +14,18 @@ The purchase history spans **2018-11-21 to 2019-03-18**. I used the historical s
 
 ## Targeting under a fixed budget
 
-On the validation set, I compared candidate models and budgets using estimated uplift minus 1.96 standard errors. I selected the T-learner with the original 31 features and a 50% contact budget, then evaluated the locked rule once on the final holdout of 40,008 eligible customers. The frequency rule ranks customers by descending receipt count before the historical cutoff. Both rules use the top 20,004 slots.
+On the validation set, I compared candidate models and budgets using estimated uplift minus 1.96 standard errors. I selected the T-learner with the original 31 features and a 50% contact budget, then evaluated the locked rule once on the final holdout of 40,008 eligible customers. The frequency rule ranks customers by descending receipt count before the historical cutoff. Both rules use the top 20,004 slots. The table reports the locked T-learner's estimated uplift over each reference.
 
-| Comparison | Additional buyers per 1,000 eligible | Per 1,000 planned contacts | 95% bootstrap interval per 1,000 eligible |
+| Reference | Additional buyers per 1,000 eligible | Per 1,000 planned contacts | 95% bootstrap interval per 1,000 eligible |
 |---|---:|---:|---|
-| Historical purchase frequency at the same budget | +10.50 | +20.99 | Paired [4.15, 16.58] |
-| No contact | +21.96 | +43.93 | [15.43, 28.35] |
+| vs. historical purchase frequency (same budget) | +10.50 | +20.99 | Paired [4.15, 16.58] |
+| vs. no contact | +21.96 | +43.93 | [15.43, 28.35] |
 
-The eligible-customer denominator includes the uncontacted half of the holdout. Each curve is relative to no contact. At the point estimate, the locked rule has positive incremental contribution versus no contact when contact cost is below about **4.4%** of the contribution from an additional purchase. The break-even ratio is **0.0439**.
+The eligible-customer denominator includes the half of the holdout that the rule did not select. Each curve is relative to no contact. At the point estimate, the locked rule has positive incremental contribution versus no contact when contact cost is below about **4.4%** of the contribution from an additional purchase. The break-even ratio is **0.0439**.
 
 [Results](docs/05_执行结果与验收报告.md) · [Data audit](docs/03_数据审查与环境.md) · [References](docs/02_参考方法与迁移说明.md) · [Workflow](docs/07_详细工作流程与注意事项.md) · [Review](docs/08_成果审核与修复记录.md) · [Frozen results](results/2026-12-02/final_result.json) · [Verification summary](results/2026-12-02/independent_acceptance.json)
 
-Published documents retain their original numbers. The planning drafts (01 and 04) and work log (06) are kept in the local project.
+Published documents retain their original numbers. The remaining numbered documents are kept in the local project.
 
 ## Overall purchase rate
 
