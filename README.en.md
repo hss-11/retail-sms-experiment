@@ -46,3 +46,5 @@ The main analysis code (`prepare.py`, `analyze.py`, and `features.sql`) and deta
 I checked whether the observed group sizes departed from an assumed 1:1 allocation. The sample ratio test gave p≈0.863, so the counts provide no evidence of a departure from that split. Causal interpretation still depends on how customers were assigned.
 
 The public sample lacks full assignment logs, delivery records, and the exact customer-level outcome window. A decision to expand targeting would also need contact cost, incremental margin, and opt-out data.
+
+My original code and documentation are licensed under MIT. The X5 RetailHero dataset is subject to the publisher's terms. [Repository license](LICENSE) · [Dataset source](https://ods.ai/competitions/x5-retailhero-uplift-modeling/data)

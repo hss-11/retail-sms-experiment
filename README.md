@@ -46,3 +46,5 @@ python baseline.py --download
 我以 1:1 为目标分流比例，检验观测到的两组客户人数是否偏离该比例。p≈0.863，样本人数没有提供偏离预期的证据。因果解释仍依赖实际分配机制。
 
 公开样本缺少完整随机分配日志、短信送达和逐客户结果窗口。是否应扩大投放，还需要触达成本、增量毛利和退订数据。
+
+我编写的代码和文档采用 MIT 许可证。X5 RetailHero 数据适用原发布方的条款。[仓库许可证](LICENSE) · [数据来源](https://ods.ai/competitions/x5-retailhero-uplift-modeling/data)
