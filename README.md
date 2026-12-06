@@ -1,26 +1,34 @@
-# 零售短信营销实验分析
+# X5 短信营销实验分析
 
-X5 RetailHero 公开数据个人项目。第一阶段回答一个经营问题：在公开有标签的客户中，短信营销处理组和对照组的购买率相差多少？
+[English](README.en.md)
+
+我用 X5 RetailHero 的公开样本复算了一次短信营销 A/B 实验。先核对客户、分组和购买标签，再算两组购买率相差多少。
+
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB)](baseline.py)
+[![X5 RetailHero](https://img.shields.io/badge/数据-X5%20RetailHero-29578A)](https://ods.ai/competitions/x5-retailhero-uplift-modeling/data)
+[![A/B](https://img.shields.io/badge/结果-A%2FB-217A59)](results/baseline.json)
+
+## 结果与口径
 
 | 组别 | 客户数 | 购买客户数 | 购买率 |
 |---|---:|---:|---:|
 | 对照 | 100,058 | 60,363 | 60.328% |
 | 处理 | 99,981 | 63,639 | 63.651% |
 
-购买率相差 **3.323 个百分点**，客户级近似 95% 区间为 **[2.898, 3.748] 个百分点**，相对对照组高约 **5.51%**。这里每人只计一次，购买标签只记录是否购买。数据说明和业务背景见 [X5 竞赛数据页](https://ods.ai/competitions/x5-retailhero-uplift-modeling/data)。
+处理组购买率高 **3.323 个百分点**，客户级近似 95% 区间为 **[2.898, 3.748] 个百分点**。以对照组购买率为基准，相对差约 **+5.51%**。分母是各组客户，每名客户计一次，购买标签记录是否购买。
 
-## 如何复现
+## 快速开始
 
-安装 Python 3.11 或更新版本，在仓库目录执行以下命令。脚本仅使用标准库，会从 scikit-uplift 的公开镜像取得压缩文件，并核验 SHA256。
+在仓库目录使用 Python 3.11 或更新版本。脚本用标准库运行，会从 scikit-uplift 公开镜像下载压缩包并核验 SHA256。
 
 ```sh
 python baseline.py --download
 ```
 
-已有相同版本的压缩原文件时，使用 `python baseline.py --input PATH_TO_FILE`。输出是汇总 JSON，可与仓库中的 [基准结果](results/baseline.json) 核对。镜像和原始数据的关系见 [scikit-uplift 数据文档](https://www.uplift-modeling.com/en/latest/api/datasets/fetch_x5.html)。
+已有同一版本的压缩包时，运行 `python baseline.py --input PATH_TO_FILE`。终端输出可与[基准结果](results/baseline.json)核对。[镜像说明](https://www.uplift-modeling.com/en/latest/api/datasets/fetch_x5.html)记录了数据来源。
 
-## 怎样理解结果
+## 已知限制
 
-脚本检查客户标识唯一、分组和结果均为二元值，然后分别计算购买人数和分母。差值区间采用两独立样本均值差的正态近似。假设目标分流为 1:1 时，样本比例检验 p≈0.863。该检验只能发现与假设比例的偏离。完整随机分配日志、短信送达和逐客户标签窗口在公开文件中均缺失，因此因果解释依赖分配等假设。
+我用两独立样本均值差的正态近似计算区间。假设预定分流为 1:1，样本比例检验得到 p≈0.863。检验针对样本比例，因果解释还依赖实际分配机制。
 
-适用范围是这次历史营销样本。评估是否应扩大投放还需要触达成本、增量毛利和退订等指标。本版包含数据获取说明、质量检查、总体 A/B 分析和可复算的汇总结果。
+公开样本缺少完整随机分配日志、短信送达和逐客户结果窗口。是否应扩大投放，还需要触达成本、增量毛利和退订数据。
