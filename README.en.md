@@ -10,7 +10,7 @@ The purchase history spans **2018-11-21 to 2019-03-18**. I used the historical s
 [![X5 RetailHero](https://img.shields.io/badge/Data-X5%20RetailHero-29578A)](https://ods.ai/competitions/x5-retailhero-uplift-modeling/data)
 [![A/B](https://img.shields.io/badge/Results-A%2FB-217A59)](results/baseline.json)
 
-![Final-holdout budget curves showing 10.50 additional buyers per 1,000 eligible customers over purchase frequency at 50% coverage](docs/images/retailhero-budget.png)
+![Contact budget and purchase uplift curves on the X5 holdout](docs/images/retailhero-budget.png)
 
 ## Targeting under a fixed budget
 

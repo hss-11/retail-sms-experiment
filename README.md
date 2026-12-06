@@ -10,7 +10,7 @@
 [![X5 RetailHero](https://img.shields.io/badge/数据-X5%20RetailHero-29578A)](https://ods.ai/competitions/x5-retailhero-uplift-modeling/data)
 [![A/B](https://img.shields.io/badge/结果-A%2FB-217A59)](results/baseline.json)
 
-![最终留出集预算曲线，50% 预算下 T-learner 相对历史频次规则每千名适用客户估计多 10.50 名购买客户](docs/images/retailhero-budget.png)
+![X5 最终留出集的触达预算与购买增量曲线](docs/images/retailhero-budget.png)
 
 ## 同预算策略
 
