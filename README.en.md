@@ -15,7 +15,7 @@ I used the public X5 RetailHero sample to estimate the purchase-rate difference 
 | Control | 100,058 | 60,363 | 60.328% |
 | Treatment | 99,981 | 63,639 | 63.651% |
 
-The treatment group was **3.323 percentage points** higher. The approximate customer-level 95% interval was **[2.898, 3.748] percentage points**. The relative difference from the control rate was about **+5.51%**. Each customer contributes one binary purchase outcome to their group.
+The treatment group was **3.323 percentage points** higher. The approximate customer-level 95% interval was **[2.898, 3.748] percentage points**. The relative difference from the control rate was about **+5.51%**. Each customer contributes one binary purchase outcome to their group. I used a normal approximation for the difference between two independent proportions.
 
 ## Quick start
 
@@ -41,6 +41,6 @@ See the [frozen results](results/2026-12-02/final_result.json) and [verification
 
 ## Limits
 
-I used a normal approximation for the difference between two independent proportions. Under a planned 1:1 split, the sample ratio check gave p≈0.863. Causal interpretation still depends on how customers were assigned.
+I checked whether the observed group sizes departed from an assumed 1:1 allocation. The sample ratio test gave p≈0.863, so the counts provide no evidence of a departure from that split. Causal interpretation still depends on how customers were assigned.
 
 The public sample lacks full assignment logs, delivery records, and the exact customer-level outcome window. A decision to expand targeting would also need contact cost, incremental margin, and opt-out data.
