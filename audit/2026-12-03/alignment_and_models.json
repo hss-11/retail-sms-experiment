@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "model_prediction_max_abs_error": {
+    "m0": 1.1102230246251565e-16,
+    "m1": 1.1102230246251565e-16,
+    "DR": 9.996344030316351e-17,
+    "response": 1.1102230246251565e-16
+  },
+  "original_rows_labels_and_split": "PASS",
+  "policy_and_reference_masks": "PASS",
+  "validation_selection": "PASS",
+  "crossfit_aggregate_recalculation": "PASS",
+  "all_500_bootstrap_draws": "PASS",
+  "new_model_fits": 0,
+  "note": "Fold models were not saved: historical fit exclusion supported by code/fit logs, not independently reconstructible from OOF predictions alone."
+}

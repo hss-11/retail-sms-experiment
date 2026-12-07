@@ -1,0 +1,49 @@
+{
+  "queries": {
+    "clients": "SELECT COUNT(*) AS \"rows\",COUNT(DISTINCT client_id) unique_clients,MIN(age) min_age,MAX(age) max_age,COUNT(*) FILTER(WHERE age<0 OR age>110) implausible_age FROM clients",
+    "experiment": "SELECT COUNT(*) AS \"rows\", COUNT(DISTINCT client_id) unique_clients,COUNT(*) FILTER(WHERE treatment_flg NOT IN (0,1) OR target NOT IN (0,1) OR treatment_flg IS NULL OR target IS NULL) invalid_labels FROM uplift_train",
+    "arms": "SELECT treatment_flg,COUNT(*) clients FROM uplift_train GROUP BY 1 ORDER BY 1",
+    "missing_clients": "SELECT COUNT(*) missing FROM uplift_train ANTI JOIN clients USING(client_id)",
+    "client_dates": "SELECT MIN(first_issue_date) first_card, MAX(first_issue_date) last_card FROM clients"
+  },
+  "results": {
+    "clients": [
+      {
+        "rows": 400162,
+        "unique_clients": 400162,
+        "min_age": -7491,
+        "max_age": 1901,
+        "implausible_age": 1128
+      }
+    ],
+    "experiment": [
+      {
+        "rows": 200039,
+        "unique_clients": 200039,
+        "invalid_labels": 0
+      }
+    ],
+    "arms": [
+      {
+        "treatment_flg": 0,
+        "clients": 100058
+      },
+      {
+        "treatment_flg": 1,
+        "clients": 99981
+      }
+    ],
+    "missing_clients": [
+      {
+        "missing": 0
+      }
+    ],
+    "client_dates": [
+      {
+        "first_card": "2017-04-04 18:24:18",
+        "last_card": "2019-03-15 21:50:56"
+      }
+    ],
+    "purchases_status": "not_fully_downloaded"
+  }
+}

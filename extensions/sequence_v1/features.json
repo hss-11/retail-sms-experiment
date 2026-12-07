@@ -1,0 +1,33 @@
+{
+  "customers": 120023,
+  "moments": 860775,
+  "short8": 27380,
+  "single": 2302,
+  "F1_added": [
+    "n_tail",
+    "short_tail",
+    "mean_x",
+    "sd_x",
+    "min_x",
+    "max_x",
+    "mean_gap",
+    "sd_gap",
+    "span_days",
+    "no_gap"
+  ],
+  "F2_added": [
+    "last_deviation",
+    "half_change",
+    "amount_slope",
+    "neighbor_change",
+    "gap_change",
+    "gap_slope",
+    "last_deviation_undefined",
+    "half_change_undefined",
+    "amount_slope_undefined",
+    "neighbor_change_undefined",
+    "gap_change_undefined",
+    "gap_slope_undefined"
+  ],
+  "toy_checks": "PASS"
+}

@@ -1,0 +1,8 @@
+{
+  "five_raw_hashes": "PASS",
+  "receipt_grain_and_cutoff": "PASS",
+  "rows": 200039,
+  "features": 31,
+  "elapsed_seconds": 20.599461555480957,
+  "status": "PASS"
+}

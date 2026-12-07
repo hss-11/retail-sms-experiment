@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-03",
+  "pool": "original development only",
+  "inner_train_fraction": 0.75,
+  "split_seeds": [
+    20261203,
+    20261204,
+    20261205
+  ],
+  "model_seeds": [
+    20261203,
+    20261204,
+    20261205
+  ],
+  "fixed_budget": 0.5,
+  "models": [
+    "T",
+    "DR"
+  ],
+  "fit_cap": 45,
+  "original_validation_used": false,
+  "original_final_used": false,
+  "ranking_selection": "none; report every predeclared run"
+}

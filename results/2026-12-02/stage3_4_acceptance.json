@@ -1,0 +1,9 @@
+{
+  "status": "PASS_WITH_IDENTIFICATION_LIMITS",
+  "fits": 21,
+  "oof_coverage": 120023,
+  "selection_locked_before_final": true,
+  "one_final_evaluation": true,
+  "bootstrap_replicates": 500,
+  "warnings": []
+}

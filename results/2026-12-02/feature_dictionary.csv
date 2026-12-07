@@ -1,0 +1,32 @@
+﻿feature,source,window,unit,available_before_reference,missing_rule,definition_location
+receipts,transactions,observed history,count or ratio; see SQL expression,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+amount,transactions,observed history,source monetary unit,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+mean_receipt,transactions,observed history,source monetary unit,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+median_receipt,transactions,observed history,source monetary unit,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+max_receipt,transactions,observed history,source monetary unit,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+sd_receipt,transactions,observed history,source monetary unit,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+recency_days,transactions,observed history,days,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+observed_days,transactions,observed history,days,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+active_days,transactions,observed history,days,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+receipts_7,transactions,7 days,count or ratio; see SQL expression,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+amount_7,transactions,7 days,source monetary unit,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+active_days_7,transactions,7 days,days,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+receipts_28,transactions,28 days,count or ratio; see SQL expression,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+amount_28,transactions,28 days,source monetary unit,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+active_days_28,transactions,28 days,days,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+receipts_56,transactions,56 days,count or ratio; see SQL expression,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+amount_56,transactions,56 days,source monetary unit,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+active_days_56,transactions,56 days,days,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+line_count,purchases LEFT JOIN products,observed history,count or ratio; see SQL expression,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+unique_products,purchases LEFT JOIN products,observed history,count or ratio; see SQL expression,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+unique_stores,purchases LEFT JOIN products,observed history,count or ratio; see SQL expression,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+unique_categories,purchases LEFT JOIN products,observed history,count or ratio; see SQL expression,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+positive_qty_products,purchases LEFT JOIN products,observed history,count or ratio; see SQL expression,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+zero_quantity_share,purchases LEFT JOIN products,observed history,count or ratio; see SQL expression,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+missing_brand_share,purchases LEFT JOIN products,observed history,count or ratio; see SQL expression,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+own_brand_line_share,purchases LEFT JOIN products,observed history,count or ratio; see SQL expression,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+alcohol_line_share,purchases LEFT JOIN products,observed history,count or ratio; see SQL expression,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+recent_frequency_change,transactions,observed history,count or ratio; see SQL expression,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+recent_amount_change,transactions,observed history,source monetary unit,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+active_day_share,transactions,observed history,count or ratio; see SQL expression,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql
+short_history,transactions,observed history,count or ratio; see SQL expression,"yes, source history declared pre-communication",no nulls after SQL; zero window sum means no observed transactions,features.sql

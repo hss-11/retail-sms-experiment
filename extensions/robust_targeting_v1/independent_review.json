@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "folds": 3,
+  "source_dev_ids": 120023,
+  "models_replayed": 42,
+  "max_prediction_error": 0,
+  "values_checked": 117,
+  "paired_comparisons_checked": 63,
+  "stability_rows_checked": 18,
+  "sample_membership": "PASS",
+  "original_final_excluded": "PASS",
+  "new_fits": 0
+}

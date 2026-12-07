@@ -1,0 +1,35 @@
+[
+  {
+    "file": "clients.csv.gz",
+    "url": "https://sklift.s3.eu-west-2.amazonaws.com/clients.csv.gz",
+    "bytes": 7637755,
+    "md5": "b9cdeb2806b732771de03e819b3354c5",
+    "sha256": "bfca1719b862735ae9816ed9bbba6924931c6a4dff761c481efe9addff458429"
+  },
+  {
+    "file": "uplift_train.csv.gz",
+    "url": "https://sklift.s3.eu-west-2.amazonaws.com/uplift_train.csv.gz",
+    "bytes": 1182423,
+    "md5": "2720bbb659daa9e0989b2777b6a42d19",
+    "sha256": "0a218e864a1ec1dfe26e980a082b81d5f46d199c4a6ae32abbaa95265af1c2c7"
+  },
+  {
+    "file": "uplift_test.csv.gz",
+    "url": "https://hf-mirror.com/datasets/pytorch-lifestream/retailhero-uplift/resolve/main/data/uplift_test.csv.gz",
+    "bytes": 1074829,
+    "sha256": "8b98fe6ee94478253f40e7ed7ebbbefeb47c78ab37fd41111f3b35b8b69373e0"
+  },
+  {
+    "file": "products.csv.gz",
+    "url": "https://hf-mirror.com/datasets/pytorch-lifestream/retailhero-uplift/resolve/main/data/products.csv.gz",
+    "bytes": 1054470,
+    "sha256": "6b72e025ff77974940ebdba63998a4349ae290a33efeb41f29989fdea6e96573"
+  },
+  {
+    "file": "purchases.csv.gz",
+    "url": "https://sklift.s3.eu-west-2.amazonaws.com/purchases.csv.gz",
+    "bytes": 669979268,
+    "md5": "48d2de13428e24e8b61d66fef02957a8",
+    "sha256": "3d57519fa92b553fd1e947c120add475cc42e0c64c323a52cef5aebe8645c8e2"
+  }
+]

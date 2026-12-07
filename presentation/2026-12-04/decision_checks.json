@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "tests": [
+    "source hashes and units",
+    "zero cost identity",
+    "per-1000 denominator",
+    "invalid inputs"
+  ],
+  "llm_called": false,
+  "new_fits": 0
+}

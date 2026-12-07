@@ -1,0 +1,11 @@
+{
+  "results/2026-12-02/primary.json": "29393a02a5453f6d0520869b4da20fc162643590c291753c0cbd4b8259a28e07",
+  "results/2026-12-02/final_result.json": "45140d375e3be11381f96b425fc9c845b973a4bf6fa3ab48077f0831f286907f",
+  "results/2026-12-02/precision_comparison.json": "66a9c7f5589bab081e9eb2d344c4b171eb01b72ba2d54b2b778bcd7d6e70a168",
+  "results/2026-12-02/stage1_acceptance.json": "944a03f854ae4107809ede82791d2460cd8a3ebdaf8264c32153754f81ce4d6f",
+  "results/2026-12-02/independent_acceptance.json": "b60a02923bab5d062caa663e7e989c3bf6efab52f179508d11221f3e31c0490c",
+  "results/2026-12-02/balance.csv": "e1264ef6f512fb5536d77c3c132a2d6d94d7c34909ef76bea8dc327bb64c385c",
+  "results/2026-12-02/heldout_policies.csv": "91a0ac40591b0c65bfb487f4c7b8d1ff8c9359a1be79fdf10edff0d5e1ca70c4",
+  "audit/finalization-2026-12-03/stability/runs.csv": "0ababaea528ce2355dda504769c1f66dcf94afc8d44420d19f823f335fd706e7",
+  "presentation/2026-12-04/daily_receipts.json": "16ef8a1faaa01129fd6970add930d57438e50c176e8df1de4faac714e897d573"
+}

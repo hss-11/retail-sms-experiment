@@ -1,0 +1,15 @@
+{
+  "chosen": {
+    "model": "T",
+    "budget": 0.5,
+    "estimate": 0.02180819397452261,
+    "se": 0.0032128101798387333,
+    "low": 0.01551108602203869,
+    "high": 0.028105301927006526
+  },
+  "reference": "frequency",
+  "criterion": "maximize validation AIPW gain minus 1.96 standard errors, including no-contact; one heldout evaluation",
+  "model_sha256": "3a8f6ae4f5c0f1d40168ad9cca0b77dd78caae8a3bcb40a397f7a9bff90a6d05",
+  "config_sha256": "89a0690b1e230958778f4004a2e7276e8233152bd44b2d57bd0b864689472bf7",
+  "final_not_evaluated_yet": true
+}

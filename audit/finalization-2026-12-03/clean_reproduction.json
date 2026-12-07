@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "scope": "clean dependency installation; saved-model predictions and saved primary/policy arithmetic, no refitting",
+  "python": "3.11.16 | packaged by Anaconda, Inc. | (main, Aug 27 2026, 14:36:16) [MSC v.1942 64 bit (AMD64)]",
+  "include_system_site_packages": false,
+  "prediction_max_error": {
+    "m0": 1.1102230246251565e-16,
+    "m1": 1.1102230246251565e-16,
+    "DR": 9.996344030316351e-17,
+    "response": 1.1102230246251565e-16
+  },
+  "new_fits": 0,
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.1.4",
+    "scipy": "1.11.4",
+    "scikit-learn": "1.4.1.post1",
+    "joblib": "1.5.3"
+  },
+  "raw_experiment_labels_and_primary": "PASS"
+}

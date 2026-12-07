@@ -1,0 +1,15 @@
+{
+  "dev_clients": 120023,
+  "less_than_2_receipts": 2302,
+  "less_than_8_receipts": 27380,
+  "last8_upper_rows": 860775,
+  "receipt_counts_quantiles": {
+    "0.0": 1.0,
+    "0.25": 8.0,
+    "0.5": 15.0,
+    "0.75": 27.0,
+    "1.0": 320.0
+  },
+  "same_timestamp_groups_all_customers": 12,
+  "raw_scope": "same-time count is all 400162 customers; tail8 count is development only; no label analysis"
+}

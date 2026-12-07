@@ -1,0 +1,7 @@
+{
+  "status": "PASS_WITH_IDENTIFICATION_LIMITS",
+  "independent_primary_check": "PASS",
+  "srm_assumption": ".5/.5, not confirmed assignment logs",
+  "srm_p": 0.8633113903439603,
+  "max_abs_smd": 0.008775999183385405
+}

@@ -1,0 +1,10 @@
+{
+  "fits": 12,
+  "seconds": 9.23399999999674,
+  "protocol_sha256": "ed0185030a9a9618f09d5b8c46eb305fa4be891658704559554b8d675e2aa364",
+  "feature_sha256": "8e418dbaf373030e13e38b776e4130e308279bb364f976db48f4f926d432085b",
+  "dimensions": {
+    "F1": 41,
+    "F2": 53
+  }
+}

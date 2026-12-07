@@ -1,0 +1,17 @@
+{
+  "programmatic": "PASS",
+  "real_browser": "Tabbit Chromium",
+  "tested_widths": [
+    390,
+    1440
+  ],
+  "tabs": 3,
+  "visual_review": "local screenshots inspected after fixes",
+  "fixes": [
+    "static compact tables",
+    "two-column legend",
+    "explicit units"
+  ],
+  "external_vision_script": "blocked by execution policy; policy not changed",
+  "full_accessibility_audit": false
+}

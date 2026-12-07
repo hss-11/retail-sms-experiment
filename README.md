@@ -25,7 +25,7 @@
 
 [执行结果](docs/05_执行结果与验收报告.md) · [数据审查](docs/03_数据审查与环境.md) · [方法参考](docs/02_参考方法与迁移说明.md) · [工作流程](docs/07_详细工作流程与注意事项.md) · [审核与修复](docs/08_成果审核与修复记录.md) · [冻结结果](results/2026-12-02/final_result.json) · [验收摘要](results/2026-12-02/independent_acceptance.json)
 
-公开文档沿用完整版编号。其余编号的文档保存在本地完整版。
+完整实验包括 [开发侧稳定性](docs/09_业务探索与稳定性补充.md)、[稳健人群名单](extensions/robust_targeting_v1/02_结果复核与业务闭环.md) 和 [近期购物序列对照](extensions/sequence_v1/结果与交接.md)。在 50% 预算下，集成提高了名单稳定性；收益保持的证据仍不足。顺序特征相对近期汇总的三折点差均为负，区间均跨零。因此保留原策略。
 
 ## 总体购买率
 
@@ -40,10 +40,12 @@
 
 用 Python 3.11 或更新版本运行 `python baseline.py --download`。脚本用标准库，从 scikit-uplift 公开镜像获取压缩包并核验 SHA256。已有同一文件时运行 `python baseline.py --input PATH_TO_FILE`，输出可与[基准结果](results/baseline.json)核对。[镜像说明](https://www.uplift-modeling.com/en/latest/api/datasets/fetch_x5.html)
 
-这里的脚本复算总体 A/B。主分析的特征加工和训练代码（`prepare.py`、`analyze.py`、`features.sql`）以及 `audit/` 审计明细保存在本地完整版。
+运行 `python analysis/public_snapshot.py` 核验看板输入。安装 `pip install -r requirements-dashboard.txt` 后，运行 `python -m streamlit run dashboard/app.py` 浏览结果。六组 PNG/SVG 见 [图册](presentation/2026-12-04/gallery.html)。完整分析步骤见 [复现指南](REPRODUCE.md)。
 
 ## 已知限制
 
 在假设目标分流为 1:1 时，样本比例检验 p≈0.863，组别人数没有提供偏离该比例的证据。精确结果窗口、短信送达、真实成本和毛利仍缺。离线结果来自近期活跃的历史客户，扩大投放需要新的业务验证。
 
 我编写的代码和文档采用 MIT 许可证。X5 RetailHero 数据适用原发布方的条款。[仓库许可证](LICENSE) · [数据来源](https://ods.ai/competitions/x5-retailhero-uplift-modeling/data)
+
+[发布核验与重训误差](docs/16_完整版本发布核验.md)

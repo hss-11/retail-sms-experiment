@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "raw_labels_all_customers": 200039,
+  "raw_history_hashed_sample": 256,
+  "columns_checked": [
+    "receipts",
+    "amount",
+    "recency_days",
+    "observed_days",
+    "receipts_7"
+  ],
+  "note": "Raw history audit is a 256-customer feature cross-check, not a full recalculation of all 31 features."
+}

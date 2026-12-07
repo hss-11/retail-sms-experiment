@@ -1,0 +1,5 @@
+{
+  "prepare_refuses_locked_run": "PASS",
+  "real_inputs_unchanged": "PASS",
+  "tamper_detection_fixture": "PASS"
+}

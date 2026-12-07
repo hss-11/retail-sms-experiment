@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-05",
+  "scope": "original development customers only",
+  "folds": "reuse robust_targeting_v1 roles.npz, seed and full T as F0",
+  "reference_time": "2019-03-19 00:00:00",
+  "event": "distinct timestamp per customer, summing distinct receipts once each",
+  "window": 8,
+  "budget": 0.5,
+  "fits": 12,
+  "primary": "F2 minus F1 conditional paired AIPW per 1000 eligible customers",
+  "secondary": ["F1-F0","F2-F0","IPW","customer swaps","short-history coverage"],
+  "working_propensity": 0.5,
+  "interpretation": "Report all three folds, no pooled p value. Only consider an independent pilot for consistent, meaningful gains without major IPW conflict. Otherwise retain prior baseline. Monetary threshold unknown.",
+  "publication_scope": "only basic audit and unadjusted A/B in independent repository"
+}

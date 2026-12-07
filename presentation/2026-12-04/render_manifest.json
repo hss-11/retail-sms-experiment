@@ -1,0 +1,31 @@
+{
+  "render_date": "2026-12-04",
+  "new_fits": 0,
+  "sources": {
+    "primary.json": "5f57fc42707164fc5813fc4d167f72297b1670a3375381954e26470d1fda0df1",
+    "final_result.json": "fbec94e2940236741fe60691ac86ebec6aabf8b6affc9055c424d23cdfefcd64",
+    "heldout_policies.csv": "6e7dc252d270e87794ed9425dae576dc0cf9c4e9b8bc9b77a813c581b196d596"
+  },
+  "files": [
+    "01_购买率哑铃图.png",
+    "02_策略区间森林图.png",
+    "03_预算证据矩阵.png",
+    "04_稳定性证据图.png",
+    "05_成本决策边界.png",
+    "06_历史购买日历.png"
+  ],
+  "style": "Chinese editorial; explicit denominators and uncertainty; no illustrative stock images",
+  "image_sha256": {
+    "01_购买率哑铃图.png": "fd84f7d737f7a0c3a61d5b104dbd312a26a81b8585ae878a80f5ad8d33951f9b",
+    "02_策略区间森林图.png": "8f6e354d83de944616f7a98bee62719162c2d6a0303bec71721715c6053b2f98",
+    "03_预算证据矩阵.png": "581ec8b8180c1706bd98fad1caf76a37a6144022be2c39616ea2538215e84365",
+    "04_稳定性证据图.png": "808fad526b575fef2241b2d1c3578ee4c68bf5e52b134ede3dcf50bce9d61f5d",
+    "05_成本决策边界.png": "019fce93ca646d04836dc6de759e76b04dec9070e84d6e091bbba47bf572e613",
+    "06_历史购买日历.png": "08a66bf3d5ea0776dd442a3b0c1938351132bb066f166e8c2eca8099eaacbe8f"
+  },
+  "visual_review": "local images viewed; uncertainty, labels, clipping checked",
+  "calendar_reconciled_receipts": 8045229,
+  "original_results_unchanged": true,
+  "png_pairs": 6,
+  "svg_pairs": 6
+}

@@ -1,0 +1,36 @@
+{
+  "csv_parquet_equivalence": "PASS",
+  "rows": 200039,
+  "short_record_span": {
+    "7": 541,
+    "28": 9569,
+    "56": 20484
+  },
+  "customers_with_more_than_one_observed_receipt": 196219,
+  "receipt_quantiles": {
+    "0.0": 1.0,
+    "0.25": 8.0,
+    "0.5": 15.0,
+    "0.75": 27.0,
+    "0.99": 85.0,
+    "1.0": 320.0
+  },
+  "amount_quantiles": {
+    "0.0": 1.04,
+    "0.25": 3147.615,
+    "0.5": 6102.4400000000005,
+    "0.75": 11094.185,
+    "0.99": 41865.73839999997,
+    "1.0": 504490.38
+  },
+  "recency_quantiles": {
+    "0.0": 1.0,
+    "0.25": 2.0,
+    "0.5": 5.0,
+    "0.75": 10.0,
+    "0.99": 22.0,
+    "1.0": 23.0
+  },
+  "top_1pct_customer_history_amount_share": 0.06739233789956366,
+  "positive_qty_product_count_differs": 165174
+}

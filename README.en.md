@@ -25,7 +25,7 @@ The eligible-customer denominator includes the half of the holdout that the rule
 
 [Results](docs/05_执行结果与验收报告.md) · [Data audit](docs/03_数据审查与环境.md) · [References](docs/02_参考方法与迁移说明.md) · [Workflow](docs/07_详细工作流程与注意事项.md) · [Review](docs/08_成果审核与修复记录.md) · [Frozen results](results/2026-12-02/final_result.json) · [Verification summary](results/2026-12-02/independent_acceptance.json)
 
-Published documents retain their original numbers. The remaining numbered documents are kept in the local project.
+See the [development stability study](docs/09_业务探索与稳定性补充.md), [ensemble experiment](extensions/robust_targeting_v1/02_结果复核与业务闭环.md) and [sequence ablation](extensions/sequence_v1/结果与交接.md). Ensembling stabilized the contact list. Preservation of value at 50% coverage remains uncertain. All three paired estimates for order-sensitive versus recent-summary features were negative with intervals spanning zero. The original policy remains the pilot candidate.
 
 ## Overall purchase rate
 
@@ -40,10 +40,12 @@ The treatment group was **3.323 percentage points** higher, with a **[2.898, 3.7
 
 Use Python 3.11 or newer and run `python baseline.py --download`. The standard-library script downloads and verifies the file from the scikit-uplift mirror by SHA256. If you have the same file, run `python baseline.py --input PATH_TO_FILE` and compare the output with the [baseline results](results/baseline.json). [Mirror documentation](https://www.uplift-modeling.com/en/latest/api/datasets/fetch_x5.html)
 
-The script reproduces the overall A/B comparison. The main analysis code (`prepare.py`, `analyze.py`, and `features.sql`) and detailed audit files (`audit/`) are in the local project.
+Run `python analysis/public_snapshot.py` to verify the dashboard inputs. Install `requirements-dashboard.txt` and launch `python -m streamlit run dashboard/app.py`. See the [gallery](presentation/2026-12-04/gallery.html) and [reproduction guide](REPRODUCE.md).
 
 ## Limits
 
 Under an assumed 1:1 allocation, the sample ratio test gave p≈0.863. The group counts provide no evidence of a departure from that split. The exact outcome window, delivery records, costs, and margins are unavailable. Wider targeting needs validation beyond the historically active customers in this sample.
 
 My original code and documentation are licensed under MIT. The X5 RetailHero dataset is subject to the publisher's terms. [Repository license](LICENSE) · [Dataset source](https://ods.ai/competitions/x5-retailhero-uplift-modeling/data)
+
+[Release verification and retraining differences](docs/16_完整版本发布核验.md)

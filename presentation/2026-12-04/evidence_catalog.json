@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "implementation": "deterministic evidence cards, not an LLM agent",
+  "purchase_difference": {
+    "value": 3.3230839534620027,
+    "unit": "percentage_points",
+    "ci": [
+      2.8978913610298758,
+      3.7482765458941296
+    ],
+    "population": "200039 public labelled historical customers",
+    "source": "primary.json",
+    "interpretation": "Observed difference; causal interpretation conditional on random assignment and no interference."
+  },
+  "locked_policy": {
+    "model": "T",
+    "coverage": 0.5,
+    "value_per_1000": 21.964854965025282,
+    "bootstrap_ci_per_1000": [
+      15.433207872987746,
+      28.354127542085394
+    ],
+    "population": "40008 heldout eligible customers",
+    "source": "final_result.json",
+    "interpretation": "Fixed T/50% choice from validation, not best model chosen on heldout."
+  },
+  "limitations": [
+    "assignment logs and outcome window incomplete",
+    "historical active sample; not dormant-customer recovery",
+    "no measured cost, contribution, refunds, complaints or opt-outs",
+    "split stability does not show significant superiority on every split"
+  ],
+  "source_hashes": {
+    "primary.json": "5f57fc42707164fc5813fc4d167f72297b1670a3375381954e26470d1fda0df1",
+    "final_result.json": "fbec94e2940236741fe60691ac86ebec6aabf8b6affc9055c424d23cdfefcd64"
+  }
+}

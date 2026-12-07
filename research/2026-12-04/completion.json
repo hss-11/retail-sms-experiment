@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-04",
+  "status": "research_and_migration_design_complete",
+  "routes": [
+    "robust targeting",
+    "lightweight behavior sequences"
+  ],
+  "llm_route": "paused",
+  "new_model_fits": 0,
+  "old_final_used_for_new_selection": false,
+  "github_push": false,
+  "documents": [
+    "docs/13_稳健策略与序列案例调研.md",
+    "docs/14_两条路线迁移实施方案.md"
+  ],
+  "planned_training_not_executed": true
+}

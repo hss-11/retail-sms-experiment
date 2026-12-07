@@ -1,0 +1,9 @@
+{
+  "status": "computed_pending_independent_review",
+  "fits": 42,
+  "seconds": 23.053539037704468,
+  "protocol_sha256": "9cb8266644bd5528f00488f81971bd915918c48f32fa7b4524d89e1c08162561",
+  "old_final_used": false,
+  "old_main_model_changed": false,
+  "sequence_route_executed": false
+}

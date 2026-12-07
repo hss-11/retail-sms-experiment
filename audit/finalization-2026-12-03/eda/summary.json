@@ -1,0 +1,359 @@
+{
+  "calendar": [
+    {
+      "first_time": "2018-11-21 21:02:33",
+      "last_time": "2019-03-18 23:40:03",
+      "observed_calendar_days": 118,
+      "calendar_span": 118
+    }
+  ],
+  "monthly": [
+    {
+      "period": "2018-11",
+      "first_date": "2018-11-21 00:00:00",
+      "last_date": "2018-11-30 00:00:00",
+      "calendar_days": 10,
+      "receipts": 553288,
+      "customers": 223449,
+      "receipt_amount": 224938399.38998163
+    },
+    {
+      "period": "2018-12",
+      "first_date": "2018-12-01 00:00:00",
+      "last_date": "2018-12-31 00:00:00",
+      "calendar_days": 31,
+      "receipts": 1979356,
+      "customers": 329130,
+      "receipt_amount": 880169667.4305131
+    },
+    {
+      "period": "2019-01",
+      "first_date": "2019-01-01 00:00:00",
+      "last_date": "2019-01-31 00:00:00",
+      "calendar_days": 31,
+      "receipts": 1908118,
+      "customers": 331791,
+      "receipt_amount": 794008699.8003703
+    },
+    {
+      "period": "2019-02",
+      "first_date": "2019-02-01 00:00:00",
+      "last_date": "2019-02-28 00:00:00",
+      "calendar_days": 28,
+      "receipts": 2104788,
+      "customers": 360005,
+      "receipt_amount": 885824894.400611
+    },
+    {
+      "period": "2019-03",
+      "first_date": "2019-03-01 00:00:00",
+      "last_date": "2019-03-18 00:00:00",
+      "calendar_days": 18,
+      "receipts": 1499679,
+      "customers": 377847,
+      "receipt_amount": 659452179.4601586
+    }
+  ],
+  "stores": [
+    {
+      "store_id": "a87bebd240",
+      "receipts": 2058,
+      "customers": 200,
+      "receipt_amount": 1574110.6599999983
+    },
+    {
+      "store_id": "e3bf88fabf",
+      "receipts": 1805,
+      "customers": 206,
+      "receipt_amount": 1533689.709999999
+    },
+    {
+      "store_id": "fac91d76e3",
+      "receipts": 1789,
+      "customers": 228,
+      "receipt_amount": 1473720.879999999
+    },
+    {
+      "store_id": "cfbbd53ab7",
+      "receipts": 2488,
+      "customers": 323,
+      "receipt_amount": 1458249.8599999968
+    },
+    {
+      "store_id": "e2ea27d16d",
+      "receipts": 1512,
+      "customers": 193,
+      "receipt_amount": 1453658.5499999989
+    },
+    {
+      "store_id": "aaeb89cd5a",
+      "receipts": 1681,
+      "customers": 178,
+      "receipt_amount": 1429961.6799999983
+    },
+    {
+      "store_id": "dfb94aca9d",
+      "receipts": 2040,
+      "customers": 264,
+      "receipt_amount": 1405915.1299999978
+    },
+    {
+      "store_id": "f7390207ef",
+      "receipts": 1935,
+      "customers": 238,
+      "receipt_amount": 1375843.2299999986
+    },
+    {
+      "store_id": "b61c786803",
+      "receipts": 1691,
+      "customers": 234,
+      "receipt_amount": 1372016.2499999995
+    },
+    {
+      "store_id": "91ed29c4e2",
+      "receipts": 1121,
+      "customers": 160,
+      "receipt_amount": 1358917.2699999993
+    },
+    {
+      "store_id": "1f41964607",
+      "receipts": 2461,
+      "customers": 294,
+      "receipt_amount": 1347661.3499999992
+    },
+    {
+      "store_id": "246b8e27f8",
+      "receipts": 1889,
+      "customers": 244,
+      "receipt_amount": 1340054.129999997
+    },
+    {
+      "store_id": "86e6e77966",
+      "receipts": 1655,
+      "customers": 297,
+      "receipt_amount": 1330033.5999999982
+    },
+    {
+      "store_id": "71c2e69004",
+      "receipts": 1456,
+      "customers": 151,
+      "receipt_amount": 1327193.9699999993
+    },
+    {
+      "store_id": "246b239419",
+      "receipts": 1234,
+      "customers": 178,
+      "receipt_amount": 1321184.0399999986
+    },
+    {
+      "store_id": "04e1519f66",
+      "receipts": 1496,
+      "customers": 189,
+      "receipt_amount": 1319610.83
+    },
+    {
+      "store_id": "234ec62090",
+      "receipts": 2270,
+      "customers": 201,
+      "receipt_amount": 1316453.049999998
+    },
+    {
+      "store_id": "94fce2166c",
+      "receipts": 1631,
+      "customers": 213,
+      "receipt_amount": 1292186.2899999986
+    },
+    {
+      "store_id": "cc4d5ea2d6",
+      "receipts": 1368,
+      "customers": 216,
+      "receipt_amount": 1284238.9099999992
+    },
+    {
+      "store_id": "d25b798f30",
+      "receipts": 1608,
+      "customers": 176,
+      "receipt_amount": 1274905.149999999
+    }
+  ],
+  "categories": [
+    {
+      "category": "ad2b2e17d2",
+      "line_count": 7533317,
+      "customers": 378701,
+      "receipts": 3867176,
+      "products": 6578,
+      "zero_quantity_line_share": 0.034134498787187634
+    },
+    {
+      "category": "ed2ad1797c",
+      "line_count": 6984434,
+      "customers": 384453,
+      "receipts": 3574469,
+      "products": 3214,
+      "zero_quantity_line_share": 0.00016465185296331815
+    },
+    {
+      "category": "034aca0659",
+      "line_count": 6610656,
+      "customers": 371340,
+      "receipts": 3334422,
+      "products": 379,
+      "zero_quantity_line_share": 0.2658802696736905
+    },
+    {
+      "category": "703f4b6eb0",
+      "line_count": 4927594,
+      "customers": 369865,
+      "receipts": 2843707,
+      "products": 2377,
+      "zero_quantity_line_share": 0.11893573212403456
+    },
+    {
+      "category": "1d2939ba1d",
+      "line_count": 4328747,
+      "customers": 366157,
+      "receipts": 2892498,
+      "products": 1691,
+      "zero_quantity_line_share": 0.0
+    },
+    {
+      "category": "52f13dac0c",
+      "line_count": 3824696,
+      "customers": 348794,
+      "receipts": 2724143,
+      "products": 8804,
+      "zero_quantity_line_share": 1.0458347539255408e-05
+    },
+    {
+      "category": "14d373dff5",
+      "line_count": 2783181,
+      "customers": 309883,
+      "receipts": 2027339,
+      "products": 2353,
+      "zero_quantity_line_share": 0.0
+    },
+    {
+      "category": "fb3d79909e",
+      "line_count": 1332860,
+      "customers": 112831,
+      "receipts": 592987,
+      "products": 225,
+      "zero_quantity_line_share": 0.0
+    },
+    {
+      "category": "f2333c90fb",
+      "line_count": 1244458,
+      "customers": 262489,
+      "receipts": 1017794,
+      "products": 3277,
+      "zero_quantity_line_share": 0.07996011114878927
+    },
+    {
+      "category": "c2a3ea8d5e",
+      "line_count": 810093,
+      "customers": 221511,
+      "receipts": 649396,
+      "products": 2171,
+      "zero_quantity_line_share": 0.0010134638862451595
+    },
+    {
+      "category": "749c619457",
+      "line_count": 770524,
+      "customers": 171776,
+      "receipts": 665513,
+      "products": 2350,
+      "zero_quantity_line_share": 0.0
+    },
+    {
+      "category": "d283080a93",
+      "line_count": 668446,
+      "customers": 198985,
+      "receipts": 604770,
+      "products": 520,
+      "zero_quantity_line_share": 0.004099059609901173
+    },
+    {
+      "category": "825fe699ab",
+      "line_count": 598570,
+      "customers": 104007,
+      "receipts": 319725,
+      "products": 440,
+      "zero_quantity_line_share": 0.0
+    },
+    {
+      "category": "a2963967ff",
+      "line_count": 586851,
+      "customers": 225042,
+      "receipts": 540583,
+      "products": 16,
+      "zero_quantity_line_share": 0.0
+    },
+    {
+      "category": "de6f3b925a",
+      "line_count": 576529,
+      "customers": 193984,
+      "receipts": 492786,
+      "products": 901,
+      "zero_quantity_line_share": 0.0003052751899730976
+    },
+    {
+      "category": "6f624f4be0",
+      "line_count": 385961,
+      "customers": 77148,
+      "receipts": 242800,
+      "products": 206,
+      "zero_quantity_line_share": 0.0
+    },
+    {
+      "category": "63852cb2ab",
+      "line_count": 222265,
+      "customers": 68803,
+      "receipts": 201685,
+      "products": 257,
+      "zero_quantity_line_share": 0.0
+    },
+    {
+      "category": "4202626fcb",
+      "line_count": 189957,
+      "customers": 98019,
+      "receipts": 156186,
+      "products": 1104,
+      "zero_quantity_line_share": 0.0
+    },
+    {
+      "category": "428e08386e",
+      "line_count": 157494,
+      "customers": 50104,
+      "receipts": 129206,
+      "products": 240,
+      "zero_quantity_line_share": 0.0
+    },
+    {
+      "category": "91fb12a54a",
+      "line_count": 150332,
+      "customers": 66316,
+      "receipts": 138525,
+      "products": 239,
+      "zero_quantity_line_share": 0.00043902828406460365
+    }
+  ],
+  "basket_size": [
+    {
+      "receipts": 8045229,
+      "median_lines": 4.0,
+      "p90_lines": 12.0,
+      "max_lines": 116,
+      "mean_amount": 428.1287506540243,
+      "median_amount": 282.0
+    }
+  ],
+  "store_customer_overlap": [
+    {
+      "min_stores": 1,
+      "median_stores": 2.0,
+      "p90_stores": 5.0,
+      "max_stores": 95
+    }
+  ]
+}

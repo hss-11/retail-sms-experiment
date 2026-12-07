@@ -1,0 +1,27 @@
+{
+  "jaccard_mean": {
+    "consensus": 0.6574154881671563,
+    "mean": 0.6883458268767485
+  },
+  "matched_single_jaccard": 0.5587047882457773,
+  "jaccard_improvement": {
+    "consensus": 0.09871069992137893,
+    "mean": 0.12964103863097123
+  },
+  "mean_values_per1000": {
+    "consensus_A": 17.6167595652643,
+    "consensus_B": 17.275734265301267,
+    "frequency": 10.304730628052832,
+    "full": 19.098800453362696,
+    "mean_A": 17.835634993171432,
+    "mean_B": 18.071632308575666,
+    "none": 0.0,
+    "single_A0": 16.833591250815765,
+    "single_A1": 17.851045084227334,
+    "single_A2": 17.2587990191387,
+    "single_B0": 15.736327337920835,
+    "single_B1": 18.0172791373595,
+    "single_B2": 18.597671473175435
+  },
+  "screen_not_confirmatory": true
+}

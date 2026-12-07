@@ -1,0 +1,64 @@
+{
+  "config": {
+    "freeze_date": "2026-12-02",
+    "seed": 20261202,
+    "cutoff": "2019-03-19",
+    "assignment_probability_assumed": 0.5,
+    "identification": "Conditional on random assignment and no interference; original assignment log and outcome window unavailable",
+    "split": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "alpha": 0.05,
+    "srm_investigation_threshold": 0.001,
+    "budgets": [
+      0.1,
+      0.2,
+      0.3,
+      0.5
+    ],
+    "selection": "maximize validation AIPW gain minus 1.96 standard errors, including no-contact; one heldout evaluation",
+    "reference": "best validation frequency/value rule at selected budget",
+    "bootstrap": 500,
+    "hgb": {
+      "max_iter": 80,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 100,
+      "l2_regularization": 1.0,
+      "early_stopping": false
+    },
+    "excluded": [
+      "age",
+      "gender",
+      "first_issue_date",
+      "first_redeem_date",
+      "trn_sum_from_red",
+      "item_sum",
+      "target",
+      "treatment_flg"
+    ],
+    "subgroups": [
+      "recency_days",
+      "observed_days",
+      "receipts"
+    ],
+    "sensitivity": [
+      "e=0.48/0.52",
+      "remove amount features",
+      "remove diversity features",
+      "zero quantity audit",
+      "age exclusion audit only"
+    ],
+    "no_github_push": true
+  },
+  "config_sha256": "89a0690b1e230958778f4004a2e7276e8233152bd44b2d57bd0b864689472bf7",
+  "features_sha256": "712bc4df20bb6b44c655b6bc342afc092032841fc88b6bb4ad18304ec59546bd",
+  "split_sha256": "e185aae9a70999eee034d0ab1a4d177ad1c242cd4183133cc9eea3f259baa67b",
+  "sizes": {
+    "dev": 120023,
+    "validation": 40008,
+    "final": 40008
+  },
+  "test_role": "Labels previously included in global audit; no policy evaluation until locked selection"
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "label": "calibration_only",
+    "n": 20000,
+    "seconds": 0.2315225601196289,
+    "warnings": []
+  },
+  {
+    "label": "linear_fold0_arm0",
+    "n": 40023,
+    "seconds": 0.17203021049499512,
+    "warnings": []
+  },
+  {
+    "label": "linear_fold0_arm1",
+    "n": 39992,
+    "seconds": 0.13167452812194824,
+    "warnings": []
+  },
+  {
+    "label": "linear_fold1_arm0",
+    "n": 40023,
+    "seconds": 0.13342857360839844,
+    "warnings": []
+  },
+  {
+    "label": "linear_fold1_arm1",
+    "n": 39992,
+    "seconds": 0.2166609764099121,
+    "warnings": []
+  },
+  {
+    "label": "linear_fold2_arm0",
+    "n": 40024,
+    "seconds": 0.13332533836364746,
+    "warnings": []
+  },
+  {
+    "label": "linear_fold2_arm1",
+    "n": 39992,
+    "seconds": 0.1571643352508545,
+    "warnings": []
+  },
+  {
+    "label": "hgb_fold0_arm0",
+    "n": 40023,
+    "seconds": 0.33566808700561523,
+    "warnings": []
+  },
+  {
+    "label": "hgb_fold0_arm1",
+    "n": 39992,
+    "seconds": 0.34983015060424805,
+    "warnings": []
+  },
+  {
+    "label": "hgb_fold1_arm0",
+    "n": 40023,
+    "seconds": 0.33325791358947754,
+    "warnings": []
+  },
+  {
+    "label": "hgb_fold1_arm1",
+    "n": 39992,
+    "seconds": 0.35634422302246094,
+    "warnings": []
+  },
+  {
+    "label": "hgb_fold2_arm0",
+    "n": 40024,
+    "seconds": 0.36686134338378906,
+    "warnings": []
+  },
+  {
+    "label": "hgb_fold2_arm1",
+    "n": 39992,
+    "seconds": 0.34560227394104004,
+    "warnings": []
+  },
+  {
+    "label": "full_m0",
+    "n": 60035,
+    "seconds": 0.5058608055114746,
+    "warnings": []
+  },
+  {
+    "label": "full_m1",
+    "n": 59988,
+    "seconds": 0.5166189670562744,
+    "warnings": []
+  },
+  {
+    "label": "DR_learner",
+    "n": 120023,
+    "seconds": 0.6172096729278564,
+    "warnings": []
+  },
+  {
+    "label": "pooled_response",
+    "n": 120023,
+    "seconds": 0.99704909324646,
+    "warnings": []
+  },
+  {
+    "label": "without_amount0",
+    "n": 60035,
+    "seconds": 0.3511168956756592,
+    "warnings": []
+  },
+  {
+    "label": "without_amount1",
+    "n": 59988,
+    "seconds": 0.3554670810699463,
+    "warnings": []
+  },
+  {
+    "label": "without_diversity0",
+    "n": 60035,
+    "seconds": 0.3500218391418457,
+    "warnings": []
+  },
+  {
+    "label": "without_diversity1",
+    "n": 59988,
+    "seconds": 0.36486291885375977,
+    "warnings": []
+  }
+]

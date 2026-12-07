@@ -1,0 +1,682 @@
+{
+  "clients_schema": {
+    "sql": "DESCRIBE clients",
+    "seconds": 0.2,
+    "data": [
+      {
+        "column_name": "client_id",
+        "column_type": "VARCHAR",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "first_issue_date",
+        "column_type": "TIMESTAMP",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "first_redeem_date",
+        "column_type": "TIMESTAMP",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "age",
+        "column_type": "BIGINT",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "gender",
+        "column_type": "VARCHAR",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      }
+    ]
+  },
+  "clients_missing": {
+    "sql": "SELECT COUNT(*) AS n,COUNT(*) FILTER(WHERE \"client_id\" IS NULL) AS \"client_id\",COUNT(*) FILTER(WHERE \"first_issue_date\" IS NULL) AS \"first_issue_date\",COUNT(*) FILTER(WHERE \"first_redeem_date\" IS NULL) AS \"first_redeem_date\",COUNT(*) FILTER(WHERE \"age\" IS NULL) AS \"age\",COUNT(*) FILTER(WHERE \"gender\" IS NULL) AS \"gender\" FROM clients",
+    "seconds": 0.36,
+    "data": [
+      {
+        "n": 400162,
+        "client_id": 0,
+        "first_issue_date": 0,
+        "first_redeem_date": 35469,
+        "age": 0,
+        "gender": 0
+      }
+    ]
+  },
+  "uplift_train_schema": {
+    "sql": "DESCRIBE uplift_train",
+    "seconds": 0.05,
+    "data": [
+      {
+        "column_name": "client_id",
+        "column_type": "VARCHAR",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "treatment_flg",
+        "column_type": "BIGINT",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "target",
+        "column_type": "BIGINT",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      }
+    ]
+  },
+  "uplift_train_missing": {
+    "sql": "SELECT COUNT(*) AS n,COUNT(*) FILTER(WHERE \"client_id\" IS NULL) AS \"client_id\",COUNT(*) FILTER(WHERE \"treatment_flg\" IS NULL) AS \"treatment_flg\",COUNT(*) FILTER(WHERE \"target\" IS NULL) AS \"target\" FROM uplift_train",
+    "seconds": 0.05,
+    "data": [
+      {
+        "n": 200039,
+        "client_id": 0,
+        "treatment_flg": 0,
+        "target": 0
+      }
+    ]
+  },
+  "uplift_test_schema": {
+    "sql": "DESCRIBE uplift_test",
+    "seconds": 0.03,
+    "data": [
+      {
+        "column_name": "client_id",
+        "column_type": "VARCHAR",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      }
+    ]
+  },
+  "uplift_test_missing": {
+    "sql": "SELECT COUNT(*) AS n,COUNT(*) FILTER(WHERE \"client_id\" IS NULL) AS \"client_id\" FROM uplift_test",
+    "seconds": 0.05,
+    "data": [
+      {
+        "n": 200123,
+        "client_id": 0
+      }
+    ]
+  },
+  "products_schema": {
+    "sql": "DESCRIBE products",
+    "seconds": 0.06,
+    "data": [
+      {
+        "column_name": "product_id",
+        "column_type": "VARCHAR",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "level_1",
+        "column_type": "VARCHAR",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "level_2",
+        "column_type": "VARCHAR",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "level_3",
+        "column_type": "VARCHAR",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "level_4",
+        "column_type": "VARCHAR",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "segment_id",
+        "column_type": "DOUBLE",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "brand_id",
+        "column_type": "VARCHAR",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "vendor_id",
+        "column_type": "VARCHAR",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "netto",
+        "column_type": "DOUBLE",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "is_own_trademark",
+        "column_type": "BIGINT",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "is_alcohol",
+        "column_type": "BIGINT",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      }
+    ]
+  },
+  "products_missing": {
+    "sql": "SELECT COUNT(*) AS n,COUNT(*) FILTER(WHERE \"product_id\" IS NULL) AS \"product_id\",COUNT(*) FILTER(WHERE \"level_1\" IS NULL) AS \"level_1\",COUNT(*) FILTER(WHERE \"level_2\" IS NULL) AS \"level_2\",COUNT(*) FILTER(WHERE \"level_3\" IS NULL) AS \"level_3\",COUNT(*) FILTER(WHERE \"level_4\" IS NULL) AS \"level_4\",COUNT(*) FILTER(WHERE \"segment_id\" IS NULL) AS \"segment_id\",COUNT(*) FILTER(WHERE \"brand_id\" IS NULL) AS \"brand_id\",COUNT(*) FILTER(WHERE \"vendor_id\" IS NULL) AS \"vendor_id\",COUNT(*) FILTER(WHERE \"netto\" IS NULL) AS \"netto\",COUNT(*) FILTER(WHERE \"is_own_trademark\" IS NULL) AS \"is_own_trademark\",COUNT(*) FILTER(WHERE \"is_alcohol\" IS NULL) AS \"is_alcohol\" FROM products",
+    "seconds": 0.08,
+    "data": [
+      {
+        "n": 43038,
+        "product_id": 0,
+        "level_1": 3,
+        "level_2": 3,
+        "level_3": 3,
+        "level_4": 3,
+        "segment_id": 1572,
+        "brand_id": 5200,
+        "vendor_id": 34,
+        "netto": 3,
+        "is_own_trademark": 0,
+        "is_alcohol": 0
+      }
+    ]
+  },
+  "clients_age": {
+    "sql": "SELECT min(age) min_age,max(age) max_age,quantile_cont(age,[.01,.25,.5,.75,.99]) percentiles,count(*) FILTER(WHERE age<0 OR age>110) broad_anomalies FROM clients",
+    "seconds": 0.28,
+    "data": [
+      {
+        "min_age": -7491,
+        "max_age": 1901,
+        "percentiles": [
+          17.0,
+          34.0,
+          45.0,
+          59.0,
+          82.0
+        ],
+        "broad_anomalies": 1128
+      }
+    ]
+  },
+  "clients_gender": {
+    "sql": "SELECT gender,COUNT(*) n FROM clients GROUP BY 1",
+    "seconds": 0.28,
+    "data": [
+      {
+        "gender": "U",
+        "n": 185706
+      },
+      {
+        "gender": "F",
+        "n": 147649
+      },
+      {
+        "gender": "M",
+        "n": 66807
+      }
+    ]
+  },
+  "clients_dates": {
+    "sql": "SELECT MIN(first_issue_date) min_issue,MAX(first_issue_date) max_issue,MIN(first_redeem_date) min_redeem,MAX(first_redeem_date) max_redeem,COUNT(*) FILTER(WHERE first_redeem_date<first_issue_date) reversed_dates FROM clients",
+    "seconds": 0.33,
+    "data": [
+      {
+        "min_issue": "2017-04-04 18:24:18",
+        "max_issue": "2019-03-15 21:50:56",
+        "min_redeem": "2017-04-11 09:42:20",
+        "max_redeem": "2019-11-20 01:14:10",
+        "reversed_dates": 536
+      }
+    ]
+  },
+  "experiment_integrity": {
+    "sql": "SELECT COUNT(*) n,COUNT(DISTINCT client_id) unique_clients,COUNT(*) FILTER(WHERE target NOT IN (0,1) OR treatment_flg NOT IN (0,1) OR target IS NULL OR treatment_flg IS NULL) invalid FROM uplift_train",
+    "seconds": 0.09,
+    "data": [
+      {
+        "n": 200039,
+        "unique_clients": 200039,
+        "invalid": 0
+      }
+    ]
+  },
+  "assignment": {
+    "sql": "SELECT treatment_flg,COUNT(*) n FROM uplift_train GROUP BY 1",
+    "seconds": 0.06,
+    "data": [
+      {
+        "treatment_flg": 0,
+        "n": 100058
+      },
+      {
+        "treatment_flg": 1,
+        "n": 99981
+      }
+    ]
+  },
+  "test_integrity": {
+    "sql": "SELECT COUNT(*) n,COUNT(DISTINCT client_id) unique_clients FROM uplift_test",
+    "seconds": 0.06,
+    "data": [
+      {
+        "n": 200123,
+        "unique_clients": 200123
+      }
+    ]
+  },
+  "train_test_overlap": {
+    "sql": "SELECT COUNT(*) n FROM uplift_train JOIN uplift_test USING(client_id)",
+    "seconds": 0.12,
+    "data": [
+      {
+        "n": 0
+      }
+    ]
+  },
+  "unassigned_clients": {
+    "sql": "SELECT COUNT(*) n FROM clients ANTI JOIN (SELECT client_id FROM uplift_train UNION ALL SELECT client_id FROM uplift_test) a USING(client_id)",
+    "seconds": 0.39,
+    "data": [
+      {
+        "n": 0
+      }
+    ]
+  },
+  "products_ranges": {
+    "sql": "SELECT COUNT(DISTINCT product_id) unique_products,MIN(netto) min_netto,MAX(netto) max_netto,COUNT(*) FILTER(WHERE netto<0) negative_netto FROM products",
+    "seconds": 0.08,
+    "data": [
+      {
+        "unique_products": 43038,
+        "min_netto": 0.0,
+        "max_netto": 1150.0,
+        "negative_netto": 0
+      }
+    ]
+  },
+  "purchase_schema": {
+    "sql": "DESCRIBE purchases",
+    "seconds": 0.0,
+    "data": [
+      {
+        "column_name": "client_id",
+        "column_type": "VARCHAR",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "transaction_id",
+        "column_type": "VARCHAR",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "transaction_datetime",
+        "column_type": "TIMESTAMP",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "regular_points_received",
+        "column_type": "DOUBLE",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "express_points_received",
+        "column_type": "DOUBLE",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "regular_points_spent",
+        "column_type": "DOUBLE",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "express_points_spent",
+        "column_type": "DOUBLE",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "purchase_sum",
+        "column_type": "DOUBLE",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "store_id",
+        "column_type": "VARCHAR",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "product_id",
+        "column_type": "VARCHAR",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "product_quantity",
+        "column_type": "DOUBLE",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "trn_sum_from_iss",
+        "column_type": "DOUBLE",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      },
+      {
+        "column_name": "trn_sum_from_red",
+        "column_type": "DOUBLE",
+        "null": "YES",
+        "key": null,
+        "default": null,
+        "extra": null
+      }
+    ]
+  },
+  "purchase_missing": {
+    "sql": "SELECT COUNT(*) n,COUNT(*) FILTER(WHERE \"client_id\" IS NULL) AS \"client_id\",COUNT(*) FILTER(WHERE \"transaction_id\" IS NULL) AS \"transaction_id\",COUNT(*) FILTER(WHERE \"transaction_datetime\" IS NULL) AS \"transaction_datetime\",COUNT(*) FILTER(WHERE \"regular_points_received\" IS NULL) AS \"regular_points_received\",COUNT(*) FILTER(WHERE \"express_points_received\" IS NULL) AS \"express_points_received\",COUNT(*) FILTER(WHERE \"regular_points_spent\" IS NULL) AS \"regular_points_spent\",COUNT(*) FILTER(WHERE \"express_points_spent\" IS NULL) AS \"express_points_spent\",COUNT(*) FILTER(WHERE \"purchase_sum\" IS NULL) AS \"purchase_sum\",COUNT(*) FILTER(WHERE \"store_id\" IS NULL) AS \"store_id\",COUNT(*) FILTER(WHERE \"product_id\" IS NULL) AS \"product_id\",COUNT(*) FILTER(WHERE \"product_quantity\" IS NULL) AS \"product_quantity\",COUNT(*) FILTER(WHERE \"trn_sum_from_iss\" IS NULL) AS \"trn_sum_from_iss\",COUNT(*) FILTER(WHERE \"trn_sum_from_red\" IS NULL) AS \"trn_sum_from_red\" FROM purchases",
+    "seconds": 0.88,
+    "data": [
+      {
+        "n": 45786568,
+        "client_id": 0,
+        "transaction_id": 0,
+        "transaction_datetime": 0,
+        "regular_points_received": 0,
+        "express_points_received": 0,
+        "regular_points_spent": 0,
+        "express_points_spent": 0,
+        "purchase_sum": 0,
+        "store_id": 0,
+        "product_id": 0,
+        "product_quantity": 0,
+        "trn_sum_from_iss": 0,
+        "trn_sum_from_red": 42743212
+      }
+    ]
+  },
+  "purchase_coverage": {
+    "sql": "SELECT MIN(transaction_datetime) first_purchase,MAX(transaction_datetime) last_purchase,COUNT(DISTINCT client_id) clients,COUNT(DISTINCT product_id) products,COUNT(DISTINCT store_id) stores FROM purchases",
+    "seconds": 0.42,
+    "data": [
+      {
+        "first_purchase": "2018-11-21 21:02:33",
+        "last_purchase": "2019-03-18 23:40:03",
+        "clients": 400162,
+        "products": 42530,
+        "stores": 13882
+      }
+    ]
+  },
+  "purchase_invalid": {
+    "sql": "SELECT COUNT(*) FILTER(WHERE purchase_sum<0) negative_sum,COUNT(*) FILTER(WHERE purchase_sum=0) zero_sum_rows,COUNT(*) FILTER(WHERE product_quantity<0) negative_quantity,COUNT(*) FILTER(WHERE product_quantity=0) zero_quantity,COUNT(*) FILTER(WHERE trn_sum_from_iss<0) negative_item_amount FROM purchases",
+    "seconds": 0.39,
+    "data": [
+      {
+        "negative_sum": 0,
+        "zero_sum_rows": 620,
+        "negative_quantity": 0,
+        "zero_quantity": 2707278,
+        "negative_item_amount": 0
+      }
+    ]
+  },
+  "monthly_volume": {
+    "sql": "SELECT strftime(transaction_datetime,'%Y-%m') AS year_month,COUNT(*) rows_n,COUNT(DISTINCT client_id) clients FROM purchases GROUP BY 1 ORDER BY 1",
+    "seconds": 1.42,
+    "data": [
+      {
+        "year_month": "2018-11",
+        "rows_n": 3134775,
+        "clients": 223449
+      },
+      {
+        "year_month": "2018-12",
+        "rows_n": 11063504,
+        "clients": 329130
+      },
+      {
+        "year_month": "2019-01",
+        "rows_n": 10621547,
+        "clients": 331791
+      },
+      {
+        "year_month": "2019-02",
+        "rows_n": 12353374,
+        "clients": 360005
+      },
+      {
+        "year_month": "2019-03",
+        "rows_n": 8613368,
+        "clients": 377847
+      }
+    ]
+  },
+  "purchase_client_orphans": {
+    "sql": "SELECT COUNT(*) n FROM (SELECT DISTINCT client_id FROM purchases) p ANTI JOIN clients USING(client_id)",
+    "seconds": 0.47,
+    "data": [
+      {
+        "n": 0
+      }
+    ]
+  },
+  "product_orphans": {
+    "sql": "SELECT COUNT(*) rows_n,COUNT(DISTINCT p.product_id) products FROM purchases p ANTI JOIN products USING(product_id)",
+    "seconds": 0.45,
+    "data": [
+      {
+        "rows_n": 0,
+        "products": 0
+      }
+    ]
+  },
+  "train_without_history": {
+    "sql": "SELECT COUNT(*) n FROM uplift_train ANTI JOIN (SELECT DISTINCT client_id FROM purchases) p USING(client_id)",
+    "seconds": 0.16,
+    "data": [
+      {
+        "n": 0
+      }
+    ]
+  },
+  "future_client_dates": {
+    "sql": "SELECT COUNT(*) FILTER(WHERE first_issue_date>cutoff) issue_after_history,COUNT(*) FILTER(WHERE first_redeem_date>cutoff) redeem_after_history FROM clients CROSS JOIN (SELECT MAX(transaction_datetime) cutoff FROM purchases)",
+    "seconds": 0.34,
+    "data": [
+      {
+        "issue_after_history": 0,
+        "redeem_after_history": 44953
+      }
+    ]
+  },
+  "transaction_quality": {
+    "sql": "SELECT COUNT(*) n,COUNT(*) FILTER(WHERE rows_n>1) multirow,COUNT(*) FILTER(WHERE ts_min<>ts_max) conflicting_time,COUNT(*) FILTER(WHERE receipt_min<>receipt_max) conflicting_amount,COUNT(*) FILTER(WHERE stores>1) multiple_stores,COUNT(*) FILTER(WHERE ABS(receipt_max-item_sum)>0.01) amount_mismatch FROM transactions",
+    "seconds": 0.08,
+    "data": [
+      {
+        "n": 8045229,
+        "multirow": 6977760,
+        "conflicting_time": 0,
+        "conflicting_amount": 0,
+        "multiple_stores": 0,
+        "amount_mismatch": 6470244
+      }
+    ]
+  },
+  "transaction_key_collisions": {
+    "sql": "SELECT COUNT(*) n FROM (SELECT transaction_id,COUNT(*) n FROM transactions GROUP BY 1 HAVING COUNT(*)>1)",
+    "seconds": 0.28,
+    "data": [
+      {
+        "n": 28
+      }
+    ]
+  },
+  "receipt_distribution": {
+    "sql": "SELECT MIN(receipt_max) min_amount,MAX(receipt_max) max_amount,approx_quantile(receipt_max,[.5,.9,.99,.999]) quantiles FROM transactions",
+    "seconds": 0.16,
+    "data": [
+      {
+        "min_amount": 0.0,
+        "max_amount": 35149.04,
+        "quantiles": [
+          281.3653213984155,
+          928.6462038489351,
+          2378.597794818346,
+          4613.008992896956
+        ]
+      }
+    ]
+  },
+  "client_frequency": {
+    "sql": "SELECT MIN(n) min_receipts,MAX(n) max_receipts,approx_quantile(n,[.5,.9,.99]) quantiles FROM (SELECT client_id,COUNT(*) n FROM transactions GROUP BY 1)",
+    "seconds": 0.23,
+    "data": [
+      {
+        "min_receipts": 1,
+        "max_receipts": 320,
+        "quantiles": [
+          15,
+          42,
+          86
+        ]
+      }
+    ]
+  },
+  "duplicate_product_keys": {
+    "sql": "SELECT COUNT(*) keys_n,SUM(n-1) extra_rows FROM (SELECT client_id,transaction_id,product_id,COUNT(*) n FROM purchases GROUP BY 1,2,3 HAVING COUNT(*)>1)",
+    "seconds": 3.69,
+    "data": [
+      {
+        "keys_n": 0,
+        "extra_rows": null
+      }
+    ]
+  },
+  "amount_difference_diagnostic": {
+    "sql": "SELECT COUNT(*) FILTER(WHERE ABS(receipt_max-item_sum)<=0.01) within_cent,COUNT(*) FILTER(WHERE ABS(receipt_max-item_sum)<=1) within_one,COUNT(*) FILTER(WHERE ABS(receipt_max-item_sum)<=10) within_ten,approx_quantile(ABS(receipt_max-item_sum),[.5,.9,.99]) absolute_difference_quantiles,MIN(receipt_max-item_sum) min_difference,MAX(receipt_max-item_sum) max_difference FROM transactions",
+    "data": [
+      {
+        "within_cent": 1574985,
+        "within_one": 7014863,
+        "within_ten": 7365075,
+        "absolute_difference_quantiles": [
+          0.6399483996221882,
+          2.3390252183373414,
+          225.15000100703276
+        ],
+        "min_difference": -13.0,
+        "max_difference": 15577.97
+      }
+    ]
+  },
+  "zero_quantity_amounts": {
+    "sql": "SELECT COUNT(*) zero_quantity_rows,COUNT(*) FILTER(WHERE trn_sum_from_iss>0) positive_line_amount,COUNT(*) FILTER(WHERE purchase_sum>0) positive_receipt_amount FROM purchases WHERE product_quantity=0",
+    "data": [
+      {
+        "zero_quantity_rows": 2707278,
+        "positive_line_amount": 2699197,
+        "positive_receipt_amount": 2707273
+      }
+    ]
+  },
+  "future_dates_in_experiment": {
+    "sql": "SELECT COUNT(*) n FROM clients JOIN uplift_train USING(client_id) WHERE first_redeem_date>(SELECT MAX(transaction_datetime) FROM purchases)",
+    "data": [
+      {
+        "n": 22600
+      }
+    ]
+  }
+}

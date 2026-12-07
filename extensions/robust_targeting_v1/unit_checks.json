@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "cases": [
+    "deterministic ties",
+    "exact budget rounding",
+    "zero/all coverage",
+    "identical models consensus",
+    "Jaccard identical/disjoint"
+  ]
+}
